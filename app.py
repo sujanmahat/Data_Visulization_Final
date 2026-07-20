@@ -20,14 +20,13 @@ st.set_page_config(
 
 @st.cache_data
 def load_data():
-  df = pd.read_csv("air_quality_dashboard.csv")
+    df = pd.read_csv("air_quality_dashboard.csv")
     df["Date Local"] = pd.to_datetime(df["Date Local"])
     df["Year"] = df["Date Local"].dt.year
     df["Month"] = df["Date Local"].dt.month
     df["Month Name"] = df["Date Local"].dt.month_name()
 
     return df
-
 
 df = load_data()
 
