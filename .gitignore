@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+air_quality.csv
+.git_old_backup/
+.vscode/
